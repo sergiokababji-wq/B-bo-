@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<title>Valentine 💖</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin-top: 100px;
+        background-color: #fff0f5;
+    }
+    h1 {
+        font-size: 2.5em;
+    }
+    #yes {
+        font-size: 40px;
+        padding: 20px 50px;
+        margin: 20px;
+        background-color: hotpink;
+        color: white;
+        border: none;
+        border-radius: 15px;
+        cursor: pointer;
+    }
+    #no {
+        font-size: 8px;
+        padding: 2px 5px;
+        background-color: lightgray;
+        border: none;
+        cursor: pointer;
+    }
+    #love {
+        display: none;
+        font-size: 2.5em;
+        margin-top: 40px;
+    }
+</style>
+</head>
+<body>
+
+<h1>Hej bubban, vill du vara min valentine livet ut?</h1>
+
+<button id="yes" onclick="showLove()">JA 💘</button>
+<br>
+<button id="no">nej</button>
+
+<div id="love">😊💖 pälskar dig 💖😊</div>
+
+<script>
+function showLove() {
+    document.getElementById("love").style.display = "block";
+}
+</script>
+
+</body>
+</html>
